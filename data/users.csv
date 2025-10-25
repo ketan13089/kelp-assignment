@@ -2,3 +2,20 @@ name.firstName,name.lastName,age,address.line1,address.line2,address.city,addres
 Rohit,Prasad,35,"A-563 Rakshak Society","New Pune Road",Pune,Maharashtra,male
 Anita,Kumar,29,"Plot 12, Green Apartments","Phase 2","New Delhi",Delhi,female
 Jack,Smith,17,"10 Baker St","","London",London,male
+Priya,Sharma,42,"23, Pearl Residency","Sector 14",Gurugram,Haryana,female
+Rahul,Patel,61,"Flat 402, Sunrise Towers","Satellite",Ahmedabad,Gujarat,male
+Meera,Joshi,19,"B-10, Lotus Apartments","Baner",Pune,Maharashtra,female
+David,Lee,52,"101, Ocean View","Palm Street",Sydney,NSW,male
+Sneha,Rao,27,"33, Green Valley","Whitefield",Bengaluru,Karnataka,female
+Amit,Khurana,38,"Plot 88, Metro Heights","NH-8",Gurugram,Haryana,male
+Neha,Verma,23,"A-45, Blossom Residency","MG Road",Mumbai,Maharashtra,female
+Arjun,Mehta,45,"201, Park View","Koregaon Park",Pune,Maharashtra,male
+Lina,Williams,32,"88 King Street","Downtown",Toronto,Ontario,female
+Suresh,Reddy,58,"C-22, Lake View","Madhapur",Hyderabad,Telangana,male
+Rita,Kapoor,20,"D-12, Silver Sands","Anna Nagar",Chennai,Tamil Nadu,female
+Mohit,Singh,15,"H-45, Spring Field","Lalbagh",Lucknow,Uttar Pradesh,male
+Nisha,Chauhan,37,"B-9, Rose Apartments","Vasant Kunj",New Delhi,Delhi,female
+Aditya,Desai,48,"8B, Skyline Residency","CG Road",Ahmedabad,Gujarat,male
+Catherine,Brown,63,"10 River Street","Old Town",Edinburgh,Scotland,female
+Karan,Thakur,25,"14, Green Meadows","Phase 3",Mohali,Punjab,male
+Pooja,Mishra,30,"56, Garden Heights","Kankarbagh",Patna,Bihar,female

@@ -8,6 +8,18 @@ import { saveUsersToDB, calculateAgeDistribution } from '../services/userService
 
 const router = express.Router();
 
+router.get('/preview', async (req,res) => {
+    try{
+        const filepath = process.env.CSV_PATH;
+        const users = parseCSV(filepath);
+        res.status(200).json(users);
+
+    }catch(err){
+        console.log(err);
+        res.status(500).json({error:'Internal server error', details: err.message});
+    }
+});
+
 router.get('/upload', async (req,res) => {
     try{
         const filepath = process.env.CSV_PATH;
