@@ -1,0 +1,4 @@
+name.firstName,name.lastName,age,address.line1,address.line2,address.city,address.state,gender
+Rohit,Prasad,35,"A-563 Rakshak Society","New Pune Road",Pune,Maharashtra,male
+Anita,Kumar,29,"Plot 12, Green Apartments","Phase 2","New Delhi",Delhi,female
+Jack,Smith,17,"10 Baker St","","London",London,male
